@@ -1,0 +1,32 @@
+.editor-container {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    height: 400px;
+    overflow: auto;
+    resize: vertical; /* Allow resizing both horizontally and vertically */
+}
+
+/* CodeMirror specific styles */
+.cm-editor {
+    height: 100%;
+    width: 100%;
+}
+
+.cm-editor .cm-scroller {
+    font-family: monospace;
+    line-height: 1.5;
+}
+
+#output {
+    min-height: 100px;
+    overflow-y: auto;
+    overflow-x: auto; /* Allow horizontal scrolling */
+    background-color: #f8f9fa;
+    font-family: monospace;
+    resize: vertical;
+}
+
+#outputText {
+    white-space: nowrap; /* Prevent text from wrapping */
+    word-wrap: normal; /* Ensure normal word wrapping behavior */
+}
